@@ -1,0 +1,23 @@
+{
+  "6fdc15b2-f8dc-4878-b3c7-ee2f4da3e21b": {
+    "id": "6fdc15b2-f8dc-4878-b3c7-ee2f4da3e21b",
+    "kb_id": "02dbea89-f7ac-42a2-ab56-ea56bcb99e01",
+    "filename": "化妆品用户对话数据_模拟.pdf",
+    "status": "completed",
+    "chunk_count": 10,
+    "chunk_ids": [
+      "c20b98aa-330a-4d60-8376-bd7f05e614f1",
+      "8cfe2563-851f-4f31-ad10-9154af07105c",
+      "0f8539da-670d-4b49-b9c3-43c08bd7a731",
+      "a7797b44-c7f6-4aca-8861-cae932e5ee2d",
+      "5945f56c-3672-45c2-8b89-44083f892f16",
+      "6374b5cf-1056-4b3b-aba2-9339e90e9c70",
+      "d089126d-477b-4210-9b28-5068014168f5",
+      "b8c9d183-874e-4c15-bc8f-63e8a4596acc",
+      "93ecc7a6-c11e-4347-8742-5d41c168bd07",
+      "b7abed9f-7949-4c75-8475-8858ced85627"
+    ],
+    "file_path": "./data/pdfs\\6fdc15b2-f8dc-4878-b3c7-ee2f4da3e21b.pdf",
+    "file_hash": "205cde2b34bdfe45d486459a6509b46d"
+  }
+}
